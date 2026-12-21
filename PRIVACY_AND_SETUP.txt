@@ -1,0 +1,11 @@
+SPC Agent System 0.7.2 — friend copy
+
+Run Setup_And_Start.bat (or Start_Dashboard.bat). The executable bundles Python and app dependencies, so no separate Python install or dependency download is needed. On first launch the application creates private runtime storage under the current Windows user's LocalAppData\WorldQuantSPC folder. Each friend must use their own computer or Windows account and sign in with their own BRAIN account.
+
+This package excludes the developer's .env, BRAIN cookies, saved-password file, API keys, account settings, databases, logs, browser profiles, and agent outputs. Do not share the runtime LocalAppData folder or use the same Windows account if you need separate private data.
+
+The About page checks for updates at startup when a release channel is configured. This build has no update host configured yet; the bundled template shows the manifest format. Updates are announced with a version and package download link, and are never installed silently.
+
+The Support page saves issues locally; it does not transmit them. The app is bundled without readable project .py files. As with most desktop binaries, determined reverse engineering is still possible; this is not a code-secrecy guarantee.
+
+The app is read-only with respect to competition entries. It does not submit prompts.

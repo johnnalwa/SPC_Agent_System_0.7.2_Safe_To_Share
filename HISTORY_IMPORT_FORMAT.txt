@@ -1,0 +1,8 @@
+In Generated Prompts, expand Import prompts already submitted outside this app.
+Choose a JSON file smaller than 900 KB. It must contain an array of records like:
+[
+  {"title":"Actual earlier prompt title", "text":"The full actual prompt you submitted, not a placeholder.", "thesis":"Optional description of its real causal mechanism"}
+]
+Replace all example content with your own full historical prompt records. Up to 500
+records are accepted per file. Do not include API keys or login/session files. Import
+only records you want permanently excluded. No changes are made to BRAIN itself.

@@ -1,0 +1,2 @@
+SPC Agent System 0.7.2
+Owner-only Push update workflow with verified release ZIP uploads, immutable versioned downloads and a preconfigured hosted update manifest. Shared copies include no publishing credentials. Copying drafts remains enabled; policy reviews and permanent history remain active.

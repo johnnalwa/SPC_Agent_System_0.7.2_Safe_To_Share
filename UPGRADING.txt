@@ -1,0 +1,13 @@
+SPC AGENT SYSTEM 0.7.2
+Close the old app console/server, extract this folder and run Setup_And_Start.bat.
+
+This recipient package contains no publishing key, API keys, cookies or private history.
+Use your own account and provider keys. Private data remains in LocalAppData\WorldQuantSPC.
+
+About > Check for updates reads the preconfigured hosted update feed. Once the publisher
+has enabled recipient access, future releases are announced with a download link and
+checksum. Installation remains your choice. This one bootstrap ZIP must be installed
+manually by users who do not yet have the hosted feed configured.
+
+Push update is owner-only. Recipient copies cannot upload releases. Your publisher
+must keep owner_only/publisher.dpapi private. Do not share the owner_only folder.
